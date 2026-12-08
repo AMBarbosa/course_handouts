@@ -9,7 +9,7 @@
 # after installing all packages, load each one with library() and check if there are more error messages, in which case do as above
 
 
-install.packages("terra")  # if you have installation errors (other than missing R packages that you can install), see additional instructions at https://github.com/rspatial/terra
+install.packages('terra', repos='https://rspatial.r-universe.dev')  # if you have installation errors (other than missing R packages that you can install), see additional instructions at https://github.com/rspatial/terra
 remotes::install_github("cjcarlson/embarcadero")
 install.packages("geodata")
 install.packages("jsonlite")  # required by geodata::sp_occurrence()
